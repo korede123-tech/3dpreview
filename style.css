@@ -1,0 +1,74 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  
+  body {
+    margin: 0;
+    background: #0e0e0e;
+    color: #ffffff;
+  }
+  
+  header {
+    padding: 20px;
+    border-bottom: 1px solid #222;
+  }
+  
+  header h1 {
+    margin: 0;
+    font-size: 26px;
+  }
+  
+  header p {
+    margin-top: 5px;
+    font-size: 14px;
+    color: #aaa;
+  }
+  
+  .viewer-layout {
+    display: flex;
+    height: calc(100vh - 90px);
+  }
+  
+  /* Main Viewer */
+  .main-viewer {
+    flex: 3;
+    padding: 10px;
+  }
+  
+  .main-viewer iframe {
+    width: 100%;
+    height: 100%;
+    border-radius: 8px;
+  }
+  
+  /* Model Selector */
+  .model-selector {
+    flex: 1;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    background: #141414;
+    border-left: 1px solid #222;
+  }
+  
+  .model-box {
+    background: #1f1f1f;
+    border: 1px solid #2a2a2a;
+    padding: 15px;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: background 0.2s, border 0.2s;
+  }
+  
+  .model-box:hover {
+    background: #2a2a2a;
+    border-color: #1caad9;
+  }
+  
+  .model-box p {
+    margin: 0;
+    font-size: 14px;
+  }
+  
